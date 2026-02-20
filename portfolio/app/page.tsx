@@ -3,6 +3,7 @@ import ImpactGallery from "@/components/ImpactGallery";
 import FitmyDeepDive from "@/components/FitmyDeepDive";
 import MyPadiDeepDive from "@/components/MyPadiDeepDive";
 import TechStack from "@/components/TechStack";
+import Qualifications from "@/components/Qualifications";
 import Milestones from "@/components/Milestones";
 
 export default function Home() {
@@ -64,9 +65,10 @@ export default function Home() {
               <div className="absolute inset-0 bg-[url('/hermann.jpg')] bg-cover bg-center grayscale group-hover:grayscale-0 transition-all duration-500" />
             </div>
             <div className="space-y-6">
-              <h2 className="text-3xl md:text-4xl font-bold tracking-tight">The Evolution</h2>
+              <h2 className="text-3xl md:text-4xl font-bold tracking-tight">Afeseh-Bidnyugha Hermann Buma</h2>
+              <div className="text-forest-green font-bold text-sm tracking-widest uppercase">The Evolution</div>
               <p className="text-xl md:text-2xl text-zinc-300 leading-relaxed italic border-l-4 border-forest-green pl-6 py-2">
-                &quot;My journey began in Bamenda, fueled by a desire to see technology create tangible jobs in Cameroon. Starting as a Frontend Developer, I realized that to truly change a community, you have to build the platforms yourself. Today, I lead Fitmy and My Padi, blending software engineering with cinematic storytelling to create products that don&apos;t just work they inspire.&quot;
+                &quot;My journey began in Bamenda, fueled by a desire to see technology create tangible jobs in Cameroon. With over 3 years of experience building products like Fitmy and My Padi, I&apos;ve realized that to truly change a community, you have to build the platforms yourself. Today, I blend software engineering with cinematic storytelling to create products that don&apos;t just work—they inspire.&quot;
               </p>
             </div>
           </div>
@@ -74,6 +76,7 @@ export default function Home() {
       </section>
 
       <ImpactGallery />
+      <Qualifications />
       <FitmyDeepDive />
       <MyPadiDeepDive />
       <TechStack />

@@ -58,27 +58,27 @@ export default function FitmyDeepDive() {
                         </div>
 
                         <div className="pt-8 flex flex-wrap gap-4">
-                            <a href="https://fitmyapp.com" target="_blank" rel="noopener noreferrer" className="px-6 py-3 bg-white text-black font-bold rounded-full hover:bg-forest-green hover:text-white transition-all">
+                            <a href="https://fitmyapp.com" target="_blank" rel="noopener noreferrer" className="px-8 py-4 bg-white text-black font-bold rounded-2xl hover:bg-forest-green hover:text-white transition-all text-sm uppercase tracking-wider">
                                 Visit fitmyapp.com
                             </a>
-                            <div className="flex gap-4">
+                            <div className="flex flex-wrap gap-4">
                                 <a
                                     href="https://apps.apple.com/us/app/fitmy/id6754013858"
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="w-12 h-12 rounded-xl border border-white/10 flex items-center justify-center opacity-50 grayscale hover:grayscale-0 hover:opacity-100 transition-all cursor-pointer"
-                                    title="Download on the App Store"
+                                    className="px-6 py-4 rounded-2xl border border-white/10 flex items-center gap-3 opacity-70 hover:opacity-100 hover:border-forest-green/50 transition-all bg-zinc-900/50 group"
                                 >
-                                    <svg viewBox="0 0 24 24" className="w-6 h-6 fill-white"><path d="M17.05 20.28c-.96.95-2.04 1.9-3.26 1.9-.4 0-.78-.11-1.14-.26-.34-.14-.72-.21-1.11-.21s-.77.07-1.11.21c-.36.15-.74.26-1.14.26-1.22 0-2.3-1.04-3.26-1.9-2-1.92-3.41-5.46-3.41-8.54 0-3.26 2.06-5.02 4-5.02.6 0 1.25.17 1.76.38.38.15.8.23 1.25.23s.87-.08 1.25-.23c.51-.21 1.16-.38 1.76-.38 2.37 0 4.3 2.11 4.3 5.02 0 1.39-.31 2.82-.92 4.22-.4 1-.9 2.07-1.47 3.12zM12.03 7.25c-.15-2.23 1.66-4.07 3.51-4.04.24 2.25-1.92 4.23-3.51 4.04z" /></svg>
+                                    <svg viewBox="0 0 24 24" className="w-5 h-5 fill-white group-hover:fill-forest-green transition-colors"><path d="M17.05 20.28c-.96.95-2.04 1.9-3.26 1.9-.4 0-.78-.11-1.14-.26-.34-.14-.72-.21-1.11-.21s-.77.07-1.11.21c-.36.15-.74.26-1.14.26-1.22 0-2.3-1.04-3.26-1.9-2-1.92-3.41-5.46-3.41-8.54 0-3.26 2.06-5.02 4-5.02.6 0 1.25.17 1.76.38.38.15.8.23 1.25.23s.87-.08 1.25-.23c.51-.21 1.16-.38 1.76-.38 2.37 0 4.3 2.11 4.3 5.02 0 1.39-.31 2.82-.92 4.22-.4 1-.9 2.07-1.47 3.12zM12.03 7.25c-.15-2.23 1.66-4.07 3.51-4.04.24 2.25-1.92 4.23-3.51 4.04z" /></svg>
+                                    <span className="text-xs font-bold text-white uppercase tracking-widest">Fitmy on iOS</span>
                                 </a>
                                 <a
                                     href="https://play.google.com/store/apps/details?id=com.fitmy.mobile"
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="w-12 h-12 rounded-xl border border-white/10 flex items-center justify-center opacity-50 grayscale hover:grayscale-0 hover:opacity-100 transition-all cursor-pointer"
-                                    title="Get it on Google Play"
+                                    className="px-6 py-4 rounded-2xl border border-white/10 flex items-center gap-3 opacity-70 hover:opacity-100 hover:border-forest-green/50 transition-all bg-zinc-900/50 group"
                                 >
-                                    <svg viewBox="0 0 24 24" className="w-6 h-6 fill-white"><path d="M18.4 12c0 3.53-2.87 6.4-6.4 6.4s-6.4-2.87-6.4-6.4 2.87-6.4 6.4-6.4 6.4 2.87 6.4 6.4zm1.6 0c0-4.42-3.58-8-8-8s-8 3.58-8 8 3.58 8 8 8 8-3.58 8-8zM12 9l-3 3h2v3h2v-3h2l-3-3z" /></svg>
+                                    <svg viewBox="0 0 24 24" className="w-5 h-5 fill-white group-hover:fill-forest-green transition-colors"><path d="M18.4 12c0 3.53-2.87 6.4-6.4 6.4s-6.4-2.87-6.4-6.4 2.87-6.4 6.4-6.4 6.4 2.87 6.4 6.4zm1.6 0c0-4.42-3.58-8-8-8s-8 3.58-8 8 3.58 8 8 8 8-3.58 8-8zM12 9l-3 3h2v3h2v-3h2l-3-3z" /></svg>
+                                    <span className="text-xs font-bold text-white uppercase tracking-widest">Fitmy on Android</span>
                                 </a>
                             </div>
                         </div>
